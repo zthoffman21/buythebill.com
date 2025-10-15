@@ -1,0 +1,14 @@
+{
+  "name": "buythebill",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "packageManager": "pnpm@9.0.0",
+  "scripts": {
+    "dev:worker": "pnpm --filter @buythebill/worker dev",
+    "dev:web": "pnpm --filter @buythebill/web dev"
+  }
+}

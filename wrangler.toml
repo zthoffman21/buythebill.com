@@ -1,0 +1,15 @@
+name = "buythebill-worker"
+main = "apps/worker/src/index.ts"
+compatibility_date = "2025-10-14"
+
+[[d1_databases]]
+binding = "D1_DB"
+database_name = "buythebill-db"
+database_id = "REPLACE_WITH_YOUR_D1_ID"
+
+[[kv_namespaces]]
+binding = "KV_FLAGS"
+id = "REPLACE_WITH_YOUR_KV_ID"
+
+[vars]
+PUBLIC_SITE_URL = "https://buythebill.com"
